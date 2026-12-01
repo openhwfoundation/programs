@@ -99,12 +99,18 @@ ROD rounding.
 because the MPFR-based reference model cannot round ties away from zero. See
 [`Waivers/README.md`](Waivers/README.md).
 
-**Coverage scope.** Code coverage is measured on `/top/dut` and below, with
-statement, branch, condition, expression and FSM metrics. Expression coverage
-is Questa's focused expression coverage (FEC) of the right-hand side of
-assignments. Toggle coverage and the testbench code are not TRL-5 metrics. Functional coverage is measured
-with covergroups and cover directives. Assertions are checkers: they are
-counted by failures, not as coverage.
+**Coverage scope.** Code coverage is measured on the RTL of `/top/dut` and
+below, with statement, branch, condition, expression and FSM metrics. The
+checker modules that the testbench binds into the DUT (`cvfpu_pipeline_sva`,
+`cvfpu_stage_occupancy_sva`) are testbench code and are left out of the code
+coverage numbers and the text report; the HTML report shows them in the
+hierarchy for navigation. Their assertions and cover directives are in the
+functional report.
+Expression coverage is Questa's focused expression coverage (FEC) of the
+right-hand side of assignments. Toggle coverage and the testbench code are not
+TRL-5 metrics. Functional coverage is measured with covergroups and cover
+directives. Assertions are checkers: they are counted by failures, not as
+coverage.
 
 ### Tools
 
@@ -124,15 +130,15 @@ Regression (`simu/fpu_reg_list`): 11 tests, 186 runs, **186 pass, 0 fail**. Per-
 
 | Metric | Bins | Pre-waiver hits | Pre-waiver | Waived | Post-waiver |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Statement | 5404 | 5294 | 97.96% | 110 | **100.00%** |
-| Branch | 3371 | 3170 | 94.03% | 201 | **100.00%** |
-| Condition | 167 | 133 | 79.64% | 41 FEC rows | **100.00%** |
-| Expression | 2223 | 1849 | 83.17% | 374 terms (487 FEC rows) | **100.00%** |
+| Statement | 5363 | 5253 | 97.94% | 110 | **100.00%** |
+| Branch | 3347 | 3146 | 93.99% | 201 | **100.00%** |
+| Condition | 165 | 131 | 79.39% | 41 FEC rows | **100.00%** |
+| Expression | 2159 | 1785 | 82.67% | 374 terms (487 FEC rows) | **100.00%** |
 | FSM state | 9 | 8 | 88.88% | 1 | **100.00%** |
 | FSM transition | 16 | 13 | 81.25% | 3 | **100.00%** |
 
 Questa counts expression bins per input term. After the waivers it reports
-2111 of 2111 expression bins: a term whose missing rows are excluded counts as
+2047 of 2047 expression bins: a term whose missing rows are excluded counts as
 covered, and a term with every row excluded is removed from the total.
 
 The 843 waived items (356 statement, branch, condition and FSM items, plus

@@ -1120,44 +1120,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     72              1                    1145681     
 
 =================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[3]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fpnew_cast_multi/stage_occ_conv_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      4         4         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[3]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fpnew_cast_multi/stage_occ_conv_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       59 Item    1 (GI=1) (flush_i && inp_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=1) (flush_i && mid_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       2         2         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[3]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fpnew_cast_multi/stage_occ_conv_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    60       1 (GI=1)                        186     
-    67       1 (GI=1)                        186     
-
-=================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[3]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fpnew_cast_multi
 === Design Unit: work.fpnew_cast_multi
 =================================================================================
@@ -3484,40 +3446,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     71       1 (GI=1)                     228199     
 
 =================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp16_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      2         2         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp16_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       59 Item    1 (GI=1) (flush_i && inp_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       2         2         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp16_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    32              1                     386550     
-    60       1 (GI=1)                        186     
-
-=================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp
 === Design Unit: work.fpnew_noncomp
 =================================================================================
@@ -4123,40 +4051,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     71       1 (GI=1)                     425124     
 
 =================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp64_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      2         2         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp64_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       59 Item    1 (GI=1) (flush_i && inp_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       2         2         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp64_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    32              1                     665680     
-    60       1 (GI=1)                        186     
-
-=================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp
 === Design Unit: work.fpnew_noncomp
 =================================================================================
@@ -4760,40 +4654,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     70       1 (GI=1)                     499851     
     71       1 (GI=0)                     499697     
     71       1 (GI=1)                     499851     
-
-=================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp32_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      2         2         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp32_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       59 Item    1 (GI=1) (flush_i && inp_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       2         2         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp/stage_occ_noncomp_fp32_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    32              1                     703832     
-    60       1 (GI=1)                        186     
 
 =================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[2]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_noncomp
@@ -12596,46 +12456,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     321             1                     606257     
 
 =================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[1]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/gen_thmulti_c910_divsqrt/i_fpnew_divsqrt_th_64_c910/stage_occ_divsqrt_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      4         4         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[1]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/gen_thmulti_c910_divsqrt/i_fpnew_divsqrt_th_64_c910/stage_occ_divsqrt_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       59 Item    1 (GI=1) (flush_i && inp_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       73 Item    1 (GI=1) (flush_i && out_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       4         4         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[1]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/gen_thmulti_c910_divsqrt/i_fpnew_divsqrt_th_64_c910/stage_occ_divsqrt_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    32              1                     547114     
-    44              1                    1211194     
-    60       1 (GI=1)                        186     
-    74       1 (GI=1)                        186     
-
-=================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[1]/i_opgroup_block/gen_merged_slice/i_multifmt_slice/gen_num_lanes[0]/active_lane/lane_instance/gen_thmulti_c910_divsqrt/i_fpnew_divsqrt_th_64_c910
 === Design Unit: work.fpnew_divsqrt_th_64_multi
 =================================================================================
@@ -15157,39 +14977,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     72              1                     299644     
 
 =================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp16_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      2         2         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp16_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=1) (flush_i && mid_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       1         1         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp16_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    67       1 (GI=1)                        186     
-
-=================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[2]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma
 === Design Unit: work.fpnew_fma
 =================================================================================
@@ -17623,49 +17410,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     72              1                     549022     
 
 =================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp64_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      6         6         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp64_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       59 Item    1 (GI=1) (flush_i && inp_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=1) (flush_i && mid_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       73 Item    1 (GI=1) (flush_i && out_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       3         3         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp64_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    60       1 (GI=1)                        186     
-    67       1 (GI=1)                        186     
-    74       1 (GI=1)                        186     
-
-=================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[1]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma
 === Design Unit: work.fpnew_fma
 =================================================================================
@@ -19623,44 +19367,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_grou
     65              1                    1102464     
     68              1                     877167     
     72              1                     489870     
-
-=================================================================================
-=== Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp32_sva
-=== Design Unit: work.cvfpu_stage_occupancy_sva
-=================================================================================
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                      4         4         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp32_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-----------------Focused Expression View-----------------
-Line       59 Item    1 (GI=1) (flush_i && inp_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=1) (flush_i && mid_pipe_valid_q[1])
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                       2         2         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma/stage_occ_addmul_fp32_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_stage_occupancy_sva.sv
-    60       1 (GI=1)                        186     
-    67       1 (GI=1)                        186     
 
 =================================================================================
 === Instance: /top/dut/fpu_gen/i_fpnew_bulk/gen_operation_groups[0]/i_opgroup_block/gen_parallel_slices[0]/active_format/i_fmt_slice/gen_num_lanes[0]/active_lane/lane_instance/i_fma
@@ -21918,173 +21624,6 @@ Statement Coverage for instance /top/dut/fpu_gen/i_fpnew_bulk --
     192             1                    8449228     
     193             1                    3789410     
     194             1                    5175246     
-
-=================================================================================
-=== Instance: /top/dut/pipeline_sva
-=== Design Unit: work.cvfpu_pipeline_sva
-=================================================================================
-Branch Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Branches                        24        24         0         0   100.00%
-
-================================Branch Details================================
-
-Branch Coverage for instance /top/dut/pipeline_sva
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_pipeline_sva.sv
-------------------------------------CASE Branch------------------------------------
-    25                                   2553286     Count coming in to CASE
-    26              1                     133129     
-    26              2                     131430     
-    26              3                     132312     
-    26              4                     131648     
-    26              5                     132423     
-    26              6                     132315     
-    26              7                     132464     
-    27              1                     170867     
-    27              2                     170559     
-    28              1                     138959     
-    28              2                     139147     
-    28              3                     122854     
-    28              4                     123958     
-    28              5                     139083     
-    28              6                     138121     
-    29              1                     174543     
-    29              2                     154398     
-    29              3                     154890     
-    30              1                        186     
-Branch totals: 19 hits of 19 branches = 100.00%
-
-------------------------------------IF Branch------------------------------------
-    48                                   7165925     Count coming in to IF
-    48              1                        754     
-    49              1                    2042558     
-    50              1                    5122613     
-Branch totals: 3 hits of 3 branches = 100.00%
-
-------------------------------------IF Branch------------------------------------
-    49                                   2042558     Count coming in to IF
-    49              2                      30827     
-    49              3                    2011731     
-Branch totals: 2 hits of 2 branches = 100.00%
-
-
-Condition Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Conditions                       2         2         0         0   100.00%
-
-================================Condition Details================================
-
-Condition Coverage for instance /top/dut/pipeline_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_pipeline_sva.sv
-----------------Focused Condition View-------------------
-Line       49 Item    1  (fpu_valid_i && ~fpu_ready_o)
-Condition totals: 2 of 2 input terms covered = 100.00%
-
-
-Expression Coverage:
-    Enabled Coverage              Bins   Covered    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Expressions                     38        38         0         0   100.00%
-
-================================Expression Details================================
-
-Expression Coverage for instance /top/dut/pipeline_sva --
-
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_pipeline_sva.sv
-----------------Focused Expression View-----------------
-Line       56 Item    1  (fpu_valid_i && fpu_ready_o)
-Expression totals: 2 of 2 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       60 Item    1 (GI=0) ((bp_release && (bp_run_q == 1)) && (stalled_grp == 0))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       60 Item    1 (GI=1) ((bp_release && (bp_run_q == 1)) && (stalled_grp == 1))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       60 Item    1 (GI=2) ((bp_release && (bp_run_q == 1)) && (stalled_grp == 2))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       60 Item    1 (GI=3) ((bp_release && (bp_run_q == 1)) && (stalled_grp == 3))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       63 Item    1 (GI=0) ((bp_release && (bp_run_q == 2)) && (stalled_grp == 0))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       63 Item    1 (GI=1) ((bp_release && (bp_run_q == 2)) && (stalled_grp == 1))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       63 Item    1 (GI=2) ((bp_release && (bp_run_q == 2)) && (stalled_grp == 2))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       63 Item    1 (GI=3) ((bp_release && (bp_run_q == 2)) && (stalled_grp == 3))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=0) ((bp_release && (bp_run_q >= 3)) && (stalled_grp == 0))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=1) ((bp_release && (bp_run_q >= 3)) && (stalled_grp == 1))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=2) ((bp_release && (bp_run_q >= 3)) && (stalled_grp == 2))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-----------------Focused Expression View-----------------
-Line       66 Item    1 (GI=3) ((bp_release && (bp_run_q >= 3)) && (stalled_grp == 3))
-Expression totals: 3 of 3 input terms covered = 100.00%
-
-
-Statement Coverage:
-    Enabled Coverage              Bins      Hits    Misses  Excluded  Coverage
-    ----------------              ----      ----    ------  --------  --------
-    Statements                      23        23         0         0   100.00%
-
-================================Statement Details================================
-
-Statement Coverage for instance /top/dut/pipeline_sva --
-
-    Line         Item                      Count     Source 
-    ----         ----                      -----     ------ 
-  File /home/itahir/cvfpu-uvm-myfork/top/tb/cvfpu_pipeline_sva.sv
-    26              1                     925721     
-    27              1                     341426     
-    28              1                     802122     
-    29              1                     483831     
-    30              1                        186     
-    41              1                    2553286     
-    47              1                    7165925     
-    48              1                        754     
-    49              1                    2042558     
-    50              1                    5122613     
-    56              1                   14875360     
-    61       1 (GI=0)                        186     
-    61       1 (GI=1)                        186     
-    61       1 (GI=2)                        186     
-    61       1 (GI=3)                        186     
-    64       1 (GI=0)                        186     
-    64       1 (GI=1)                        186     
-    64       1 (GI=2)                        186     
-    64       1 (GI=3)                        186     
-    67       1 (GI=0)                        186     
-    67       1 (GI=1)                        186     
-    67       1 (GI=2)                        186     
-    67       1 (GI=3)                        186     
 
 =================================================================================
 === Instance: /top/dut

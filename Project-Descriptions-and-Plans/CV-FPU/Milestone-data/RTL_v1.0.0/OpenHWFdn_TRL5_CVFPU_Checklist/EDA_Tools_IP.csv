@@ -7,4 +7,5 @@
 ,Verification Reporting,Siemens,Questa vcover,2025.3_2,"Code and functional coverage merge, waivers (exclude.do), reports",
 ,EDA Verification IP,GNU,MPFR / GMP,4.2.2 / 6.3.0,Reference model arithmetic,Open source (LGPL)
 ,Build,PULP platform,Bender,0.29.1,Dependency management and file lists,
+,Build,GNU,GCC (g++),11.5.0 20240719 (Red Hat 11.5.0-11),Build of the C++ reference model (DPI shared library refmodel_csim_lib.so),"Compile: g++ -std=c++11 -fPIC -Wall -DUSE_QUESTA -I<model, MPFR and GMP include dirs>. Link: g++ -m64 -shared -fPIC -Bsymbolic -L<MPFR/GMP lib dirs> -Wl,-rpath,<MPFR/GMP lib dirs> -lm -lgmp -lmpfr. No -O option (default -O0)."
 ,EDA Design IP,Not Applicable: no EDA IP used in this project,,,,
