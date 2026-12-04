@@ -17,9 +17,9 @@ match the design intent by dynamic verification.
 
 | Item | Repository | Revision |
 | --- | --- | --- |
-| CV-FPU RTL (fpnew) | https://github.com/openhwgroup/cvfpu | tag `v1.0.0` |
-| CVA6 FPU wrapper (`fpu_wrap`) | https://github.com/openhwgroup/cva6 (main) | `715ca95` |
-| Verification environment | https://github.com/openhwgroup/cvfpu-uvm | tag `v1.0.0` |
+| CV-FPU RTL (fpnew) | https://github.com/openhwfoundation/cvfpu | tag `v1.0.0` |
+| CVA6 FPU wrapper (`fpu_wrap`) | https://github.com/openhwfoundation/cva6 (main) | `715ca95` |
+| Verification environment | https://github.com/openhwfoundation/cvfpu-uvm | tag `v1.0.0` |
 
 Dependencies of the RTL under test:
 
@@ -28,9 +28,11 @@ Dependencies of the RTL under test:
 | common_cells | https://github.com/pulp-platform/common_cells | tag `v1.40.0` |
 | tech_cells_generic | https://github.com/pulp-platform/tech_cells_generic | tag `v0.2.14` |
 | common_verification | https://github.com/pulp-platform/common_verification | tag `v0.2.5` |
+| T-Head C910 divider RTL (`ct_vfdsu_*`) | https://github.com/T-head-Semi/openc910 | `e0c4ad8ec7f8c70f649d826ebd6c949086453272` |
 
-The vendored divider RTL (T-Head C910 `ct_vfdsu_*`) is
-part of the cvfpu repository.
+The C910 divider RTL is vendored into the cvfpu repository
+(`vendor/openc910/`), with the patches in `vendor/patches/openc910/` applied.
+The revision above is the one recorded in `vendor/openc910.lock.hjson`.
 
 ### Deliverables
 
@@ -177,7 +179,7 @@ in [`Reports/Lint/README.md`](Reports/Lint/README.md).
 | [`Testplan/`](Testplan/) | Verification plan: `cvfpu_uvm_testplan.xlsx` and one CSV per tab (ARITH, COMP_MOVE, CONV, TESTS). Every item maps to a test, covergroup, assertion or cover property. |
 | [`Waivers/`](Waivers/) | `exclude.do`, how it is organised and applied ([`Waivers/README.md`](Waivers/README.md)), and one proof file per waiver category. |
 | [`CVFPU_waiver_list.xlsx`](CVFPU_waiver_list.xlsx) | Every waived code coverage item, with its `exclude.do` command and proof link; post-waiver coverage summary. |
-| [`CVFPU_Design_Issue_Summary.xlsx`](CVFPU_Design_Issue_Summary.xlsx) | GitHub issues of openhwgroup/cvfpu at release time, with their `DoesNotGate_v1.0.0` status. |
+| [`CVFPU_Design_Issue_Summary.csv`](CVFPU_Design_Issue_Summary.csv) | Every open GitHub issue of openhwfoundation/cvfpu at release time (pull requests are not listed), with its labels and its `DoesNotGate_v1.0.0` status. `DoesNotGate_v1.0.0` marks issues that do not gate the v1.0.0 release (waived). |
 | [`Reports/Coverage/`](Reports/Coverage/README.md) | Questa coverage reports in HTML and text: `code_cov/` (DUT statement, branch, condition, expression and FSM coverage after waivers, with excluded items shown) and `funct_cov/` (covergroups and cover directives, plus assertion failure and pass counts). |
 | [`Reports/Simulation/`](Reports/Simulation/) | Regression list and per-test results. |
 | [`Reports/Lint/`](Reports/Lint/README.md) | RTL lint log and the waiver reason for each warning class. The lint wrapper and file list are in `lint/` of cvfpu-uvm. |

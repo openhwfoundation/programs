@@ -29,7 +29,7 @@ and can be read or searched directly.
 
 **Code coverage**, `/top/dut`:
 
-| Metric | Covered | Excluded | Coverage |
+| Metric | Covered | Excluded (Questa) | Coverage |
 | --- | ---: | ---: | ---: |
 | Statement | 5253 | 110 | 100.00% |
 | Branch | 3146 | 201 | 100.00% |

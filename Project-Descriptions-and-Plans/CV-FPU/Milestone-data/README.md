@@ -14,7 +14,7 @@ checklists, reports and waivers in support of this claim.
 - README.md: scope of verification, verified configuration, frozen RTL, and summary tables of the results.
 - OpenHWFdn_TRL5_CVFPU_Checklist.xlsx: checklists for the v1.0.0 tag of CV-FPU (one tab per checklist; the same tables are in OpenHWFdn_TRL5_CVFPU_Checklist/*.csv).
 - CVFPU_waiver_list.xlsx: every waived code coverage item, with its `exclude.do` command and proof.
-- CVFPU_Design_Issue_Summary.xlsx: GitHub issues of openhwgroup/cvfpu at release time, and their waiver status.
+- CVFPU_Design_Issue_Summary.csv: GitHub issues of openhwfoundation/cvfpu at release time, and their waiver status.
 - Testplan: verification plan of the cvfpu-uvm environment.
 - Waivers: `exclude.do`, the explanation of how it is organised and applied, and one proof file per waiver category.
 - Reports: coverage (HTML), simulation regression and RTL lint reports.
