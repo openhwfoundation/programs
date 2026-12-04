@@ -1,5 +1,5 @@
 ,,,,,,,
 ,Category,Item,Sign-off Criteria,Owner,Sign-off Date,Exceptions/Waivers,Evidence / Comments
-,IP Review,IP review of source code in RTL design repo,Eclipse “CQ” audit complete,Mike Thompson,,,
-,,IP review of source code in verification repo,Eclipse “CQ” audit complete,Mike Thompson,,,
-,,IP audit on User Manual,OpenHW Staff audit compete,Mike Thompson,,,
+,IP Review,IP review of source code in RTL design repo,Eclipse IP Lab review complete,Mike Thompson,2026-12-04,,"Eclipse IP Lab work item project/openhw.corev/-/cvfpu/0.0, closed: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/work_items/34355"
+,,IP review of source code in verification repo,Eclipse IP Lab review complete,Mike Thompson,2026-12-04,,"Eclipse IP Lab work item project/openhw.corev/-/cvfpu/0.0, closed: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/work_items/34355"
+,,IP audit on User Manual,OpenHW Staff audit compete,Mike Thompson,2026-12-04,,"The user manual is in docs/ of the cvfpu repository, covered by the Eclipse IP Lab work item project/openhw.corev/-/cvfpu/0.0, closed: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/work_items/34355"
