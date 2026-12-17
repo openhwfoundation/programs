@@ -3,8 +3,11 @@
 ,Verification Planning,Top-level Verification Plan,Top-level plan is complete,Ihsane Tahir,2026-11-24,,"Testplan/cvfpu_uvm_testplan.xlsx: 48 items in four tabs (ARITH, COMP_MOVE, CONV, TESTS), including explicit out-of-scope items (FP8/FP16ALT, SIMD, INT8/INT16, ROD) and the RMM known limitation."
 ,,Per-functional Category Verification Plan,"Completed, reviewed and up-issued per review",Ihsane Tahir,2026-11-24,,"Testplan/: one tab per functional category (ARITH, COMP_MOVE, CONV, TESTS)."
 ,,Testbench Cross-reference,Each item in Vplan cross-ref’ed to testcase and/or coverage,Ihsane Tahir,2026-11-24,,"Every testplan item names its test, covergroup, assertion or cover property (columns Implementation and Coverage Method); out-of-scope items are marked N/A."
-,Code Coverage,Block/Statement Coverage,All Blocks covered,Ihsane Tahir,2026-11-26,"Waivers for fixed parameters and structurally unreachable code: Waivers/exclude.do (110 statements). RMM (exclude.do category 1.1) is a legal feature that is not verified, see Waivers/README.md.","/top/dut statement coverage 97.94% pre-waiver, 100.00% post-waiver (5253/5253). Branch 100.00% (3146/3146) and FSM states/transitions 100.00% post-waiver."
-,,100% Conditional Coverage,All conditions covered,Ihsane Tahir,2026-11-26,"Waivers: Waivers/exclude.do (41 condition FEC rows, 487 expression FEC rows), proofs in Waivers/details/.","/top/dut condition coverage 79.39% pre-waiver, 100.00% post-waiver (158/158). Expression coverage (Questa FEC) 82.67% pre-waiver, 100.00% post-waiver (2047/2047)."
+,Code Coverage,Block/Statement Coverage,All Blocks covered,Ihsane Tahir,2026-11-26,"Waivers for fixed parameters and structurally unreachable code: Waivers/exclude.do (110 statements). RMM (exclude.do category 1.1) is a legal feature that is not verified, see Waivers/README.md.","/top/dut statement coverage 97.94% pre-waiver (5253/5363), 100.00% post-waiver (5253/5253)."
+,,100% Conditional Coverage,All conditions covered,Ihsane Tahir,2026-11-26,"Waivers: Waivers/exclude.do (41 condition FEC rows), proofs in Waivers/details/.","/top/dut condition coverage 79.39% pre-waiver (131/165), 100.00% post-waiver (158/158)."
+,,100% Expressions Coverage,All expressions covered,Ihsane Tahir,2026-11-26,"Waivers: Waivers/exclude.do (487 expression FEC rows, 374 terms), proofs in Waivers/details/.","/top/dut expression coverage (Questa FEC) 82.67% pre-waiver (1785/2159), 100.00% post-waiver (2047/2047)."
+,,100% FSM Coverage,All FSM states and transitions covered,Ihsane Tahir,2026-11-26,"Waivers: Waivers/exclude.do (1 FSM state, 3 FSM transitions), proofs in Waivers/details/.","/top/dut FSM states 88.88% pre-waiver (8/9), transitions 81.25% pre-waiver (13/16); both 100.00% post-waiver."
+,,100% Branch Coverage,All branches covered,Ihsane Tahir,2026-11-26,"Waivers: Waivers/exclude.do (201 branches), proofs in Waivers/details/.","/top/dut branch coverage 93.99% pre-waiver (3146/3347), 100.00% post-waiver (3146/3146)."
 ,Functional Coverage,All cover-points attributed to a Vplan item,Human review,Ihsane Tahir,2026-11-26,,The testplan names the covergroup of each item (17 covergroups).
 ,,All cover properties attributed to a Vplan item,Human review,Ihsane Tahir,2026-11-26,,"The testplan names the SVA cover properties (cvfpu_pipeline_sva, cvfpu_stage_occupancy_sva, cvfpu_rsp_arb_sva). Assertions (cvfpu_sva) are listed as checkers."
 ,,Cover-point coverage,100%,Ihsane Tahir,2026-11-24,,Covergroup bins 8480/8480 = 100.00%.
@@ -14,3 +17,6 @@
 ,Final Report,Verification Plans,,Ihsane Tahir,2026-11-24,,Testplan/
 ,,Regression Results,,Ihsane Tahir,2026-11-24,,Reports/Simulation/README.md and regression_results.csv
 ,,Coverage Results,,Ihsane Tahir,2026-11-26,,"Summary in README.md of this release; Questa HTML reports in Reports/Coverage/ (code_cov/, funct_cov/)."
+,,,,,,,
+,,,,,,,
+,Note:,"The “DV repo” is the project-specific repository that hosts the DV environment. This could be either the same repo as the Device-Under-Test (as done by CVA6), or a “<project>-dv” repo such as cv32e20-dv or cvfpu-uvm.",,,,,

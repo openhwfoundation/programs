@@ -17,17 +17,16 @@ match the design intent by dynamic verification.
 
 | Item | Repository | Revision |
 | --- | --- | --- |
-| CV-FPU RTL (fpnew) | https://github.com/openhwfoundation/cvfpu | tag `v1.0.0` |
-| CVA6 FPU wrapper (`fpu_wrap`) | https://github.com/openhwfoundation/cva6 (main) | `715ca95` |
-| Verification environment | https://github.com/openhwfoundation/cvfpu-uvm | tag `v1.0.0` |
+| CV-FPU RTL (fpnew) | https://github.com/openhwfoundation/cvfpu | tag [`v1.0.0`](https://github.com/openhwfoundation/cvfpu/releases/tag/v1.0.0) (`6d794d1214a5d5b31b540ecaf97bdea47b99f67c`) |
+| CVA6 FPU wrapper (`fpu_wrap`) | https://github.com/openhwfoundation/cva6 (main) | `715ca958860c72862c62aacd9f92d27675568d0a` |
+| Verification environment | https://github.com/openhwfoundation/cvfpu-uvm | tag [`v1.0.0`](https://github.com/openhwfoundation/cvfpu-uvm/releases/tag/v1.0.0) (`fd8f7d95319be01ed17f37e3fef14fb094af3d04`) |
+| core-v-verif (`cv_dv_utils`, `sim_cmd`) | https://github.com/openhwfoundation/core-v-verif | `b137fd2518df92b5101c9229a59aee9d7bdf1e92` (submodule of cvfpu-uvm) |
 
 Dependencies of the RTL under test:
 
 | Component | Repository | Revision |
 | --- | --- | --- |
 | common_cells | https://github.com/pulp-platform/common_cells | tag `v1.40.0` |
-| tech_cells_generic | https://github.com/pulp-platform/tech_cells_generic | tag `v0.2.14` |
-| common_verification | https://github.com/pulp-platform/common_verification | tag `v0.2.5` |
 | T-Head C910 divider RTL (`ct_vfdsu_*`) | https://github.com/T-head-Semi/openc910 | `e0c4ad8ec7f8c70f649d826ebd6c949086453272` |
 
 The C910 divider RTL is vendored into the cvfpu repository
